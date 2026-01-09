@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Developer | 3D Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="cube-wrapper">
+            <div class="cube">
+                <div class="face front"></div>
+                <div class="face back"></div>
+                <div class="face right"></div>
+                <div class="face left"></div>
+                <div class="face top"></div>
+                <div class="face bottom"></div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="hero-canvas"></canvas>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h1 class="reveal">ALEX <span class="accent">DESIGNER</span></h1>
+                <p class="reveal">Creative Frontend Developer & 3D Enthusiast</p>
+                <a href="#projects" class="cta-btn">View Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="observe">
+            <div class="container split">
+                <div class="tilt-card" id="profile-img">
+                    <img src="https://via.placeholder.com/400" alt="Profile">
+                </div>
+                <div class="text-content">
+                    <h2>About Me</h2>
+                    <p>Building digital experiences where code meets art. I specialize in interactive 3D interfaces and high-performance web apps.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="card-inner">
+                        <div class="card-front">Frontend</div>
+                        <div class="card-back">Three.js, React, CSS3</div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="card-inner">
+                        <div class="card-front">Backend</div>
+                        <div class="card-back">Node.js, Firebase</div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="card-inner">
+                        <div class="card-front">Tools</div>
+                        <div class="card-back">Figma, Blender, Git</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card" onclick="openModal('project1')">
+                    <img src="https://via.placeholder.com/600x400" alt="Project 1">
+                    <div class="project-info">
+                        <h3>Cyber Interface</h3>
+                        <p>3D Dashboard</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="timeline">
+                <div class="timeline-item left">
+                    <div class="content">
+                        <h3>2024</h3>
+                        <p>Senior Frontend Lead</p>
+                    </div>
+                </div>
+                <div class="timeline-item right">
+                    <div class="content">
+                        <h3>2022</h3>
+                        <p>Creative Developer</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <form id="contact-form">
+                <div class="input-group">
+                    <input type="text" required>
+                    <label>Name</label>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 All Rights Reserved</p>
+        <button id="scroll-top">↑</button>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
